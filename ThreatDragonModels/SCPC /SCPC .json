@@ -30,7 +30,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB2 Google Account Services"
+                "text": "TB2 Free Google Account Services"
               }
             },
             "visible": true,
@@ -39,7 +39,7 @@
             "id": "c89facdb-40d2-4d5c-a086-d9f1ae176d17",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB2 Google Account Services",
+              "name": "TB2 Free Google Account Services",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -88,7 +88,8 @@
               "containedElements": [
                 "558d858c-17da-41bf-93b0-bef887962bfd",
                 "8dae36ba-2183-4440-b4ab-27d5a99139b8",
-                "50602527-1ce3-4f09-9e14-febc66728096"
+                "50602527-1ce3-4f09-9e14-febc66728096",
+                "f859be32-8098-4af6-9abb-c3eb25efce48"
               ]
             }
           },
@@ -1049,6 +1050,53 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F7 Hosts",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F7 Hosts"
+            ],
+            "id": "63a93a00-e1b9-4513-b5fc-dea0ed31c20f",
+            "source": {
+              "cell": "558d858c-17da-41bf-93b0-bef887962bfd",
+              "port": "68c66fb1-9ad4-45f7-917d-a9cf6e7f2c41"
+            },
+            "target": {
+              "cell": "f859be32-8098-4af6-9abb-c3eb25efce48",
+              "port": "e3f3e2a3-1d58-4b2e-ac6f-691bd7b6fc30"
+            },
+            "vertices": []
+          },
+          {
             "position": {
               "x": 380,
               "y": -490
@@ -1559,6 +1607,123 @@
             "data": {
               "type": "tm.Actor",
               "name": "E6 Personal Gmail",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 728.75,
+              "y": -355
+            },
+            "size": {
+              "width": 140,
+              "height": 50
+            },
+            "attrs": {
+              "text": {
+                "text": "E7: SCPC Website"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e3f3e2a3-1d58-4b2e-ac6f-691bd7b6fc30"
+                },
+                {
+                  "group": "right",
+                  "id": "f5ca96b0-96c6-4368-b2be-ec516996f8d6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "bf15a45d-248e-4f51-a1ca-33da3b3b45f3"
+                },
+                {
+                  "group": "left",
+                  "id": "be3367d7-baf9-4a03-bf68-784c30fcded3"
+                }
+              ]
+            },
+            "id": "f859be32-8098-4af6-9abb-c3eb25efce48",
+            "zIndex": 16,
+            "data": {
+              "type": "tm.Actor",
+              "name": "E7: SCPC Website",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
