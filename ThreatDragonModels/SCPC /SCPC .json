@@ -46,8 +46,7 @@
               "crossingFlows": [
                 "c1e2712f-143a-4bd7-b833-d647f4d715dc",
                 "131e43a9-8496-4d73-a57a-dab1bbff4832",
-                "ee178090-810a-441b-8584-cb88a84418af",
-                "a51b010a-bc51-4d64-ab98-89a5bd485046"
+                "ee178090-810a-441b-8584-cb88a84418af"
               ],
               "containedElements": [
                 "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
@@ -106,7 +105,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E3 Volunteer"
+                "text": "E2 Volunteer"
               },
               "body": {
                 "stroke": "#333333",
@@ -202,7 +201,7 @@
             "id": "8337e1ab-3dca-4781-a6a7-68bef2647d19",
             "data": {
               "type": "tm.Actor",
-              "name": "E3 Volunteer",
+              "name": "E2 Volunteer",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -343,13 +342,11 @@
                 "text": "D2 Google Drive File Storage"
               },
               "topLine": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -446,33 +443,13 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": [
-                {
-                  "id": "c1915f75-050d-45aa-a059-36005357df35",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Information disclosure",
-                  "description": "Volunteers are able to access Google Drive File Storage upon logging into their personal Gmail account. If their personal Gmail account becomes compromised, an attacker will have full access to SCPC's Google Drive File Storage. Since this requires their personal Gmail account login, there is no guarantee that they",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 8,
-                  "score": ""
-                }
-              ],
-              "threatFrequency": {
-                "tampering": 0,
-                "repudiation": 0,
-                "informationDisclosure": 3,
-                "denialOfService": 0
-              }
+              "threats": []
             }
           },
           {
@@ -486,7 +463,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E7 EasyOnNet Service Provider "
+                "text": "E3 EasyOnNet Service Provider "
               },
               "body": {
                 "stroke": "#333333",
@@ -582,7 +559,7 @@
             "id": "558d858c-17da-41bf-93b0-bef887962bfd",
             "data": {
               "type": "tm.Actor",
-              "name": "E7 EasyOnNet Service Provider ",
+              "name": "E3 EasyOnNet Service Provider ",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -718,18 +695,33 @@
               "threats": [
                 {
                   "id": "fa55be43-4652-4fb7-9def-f77d9305ab74",
-                  "title": "New STRIDE threat",
+                  "title": "T05 Unauthorized Modification of Email Content",
                   "status": "Open",
                   "severity": "TBD",
                   "type": "Tampering",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "An attacker who gains unauthorized access to the organization's email inbox may modify, delete, or alter email messages and mailbox settings. This could include changing forwarding rules, deleting important communications, modifying contact information, or altering records used for organizational operations. Unauthorized changes may disrupt business activities, conceal malicious actions, or lead to the loss of important information.",
+                  "mitigation": "Implement strong access controls by assigning individual user accounts rather than shared credentials and enabling multi-factor authentication (MFA) for all authorized users. Regularly review mailbox permissions, monitor account activity logs, and configure alerts for suspicious changes to email settings such as forwarding rules or recovery information. If migrating to Google Workspace or Microsoft 365, administrators should use centralized account management and auditing features to track and detect unauthorized modifications.",
                   "modelType": "STRIDE",
-                  "new": true,
+                  "new": false,
                   "number": 5,
                   "score": ""
                 }
-              ]
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -851,8 +843,142 @@
               {
                 "x": 390,
                 "y": -180
+              },
+              {
+                "x": 390,
+                "y": -180
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -949,7 +1075,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F7 Login",
+              "name": "F5 Login",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -965,7 +1091,7 @@
               ]
             },
             "labels": [
-              "F7 Login"
+              "F5 Login"
             ],
             "id": "ee178090-810a-441b-8584-cb88a84418af",
             "source": {
@@ -1003,7 +1129,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F8 Review/Update",
+              "name": "F6 Review/Update",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1017,7 +1143,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F8 Review/Update"
+              "F6 Review/Update"
             ],
             "id": "a3d3c041-60c0-4aeb-a5b7-80cca16f71e0",
             "source": {
@@ -1055,7 +1181,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F5 Login/Review/Update/Assign",
+              "name": "F3 Login/Review/Update/Assign",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1069,7 +1195,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F5 Login/Review/Update/Assign"
+              "F3 Login/Review/Update/Assign"
             ],
             "id": "bcb836be-4611-48d8-83e3-05a64227d8dd",
             "source": {
@@ -1102,7 +1228,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F6 Access permission is given for Volunteer Personal Emails",
+              "name": "F4 Access permission is given for Volunteer Personal Emails",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1116,7 +1242,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F6 Access permission is given for Volunteer Personal Emails"
+              "F4 Access permission is given for Volunteer Personal Emails"
             ],
             "id": "1f2a33ef-0c01-4490-9af8-8f76ba97b2e0",
             "source": {
@@ -1197,7 +1323,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F4 Access through shared account",
+              "name": "F3 Access through shared account",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1232,7 +1358,7 @@
               }
             },
             "labels": [
-              "F4 Access through shared account"
+              "F3 Access through shared account"
             ],
             "id": "cf77dfab-3f01-404d-a7f3-e534d2b615f8",
             "source": {
@@ -1244,73 +1370,6 @@
               "port": "885e3c67-4166-4b34-a5f5-486b0b932ea7"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F9 Download Files Directly (Assumed)",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": [
-                "c89facdb-40d2-4d5c-a086-d9f1ae176d17"
-              ],
-              "threatFrequency": {
-                "tampering": 0,
-                "informationDisclosure": 0,
-                "denialOfService": 0
-              }
-            },
-            "labels": [
-              "F9 Download Files Directly (Assumed)"
-            ],
-            "id": "a51b010a-bc51-4d64-ab98-89a5bd485046",
-            "source": {
-              "cell": "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
-              "port": "d10fce8f-93d1-40e5-a16a-e7a03065067c"
-            },
-            "target": {
-              "cell": "8337e1ab-3dca-4781-a6a7-68bef2647d19",
-              "port": "9ea24956-606a-4813-99d7-58c416fc07cf"
-            },
-            "vertices": [
-              {
-                "x": 850,
-                "y": 320
-              },
-              {
-                "x": 490,
-                "y": 320
-              },
-              {
-                "x": 190,
-                "y": 260
-              }
-            ]
           },
           {
             "position": {
@@ -1848,7 +1907,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E8: SCPC Website"
+                "text": "E7: SCPC Website"
               },
               "body": {
                 "stroke": "#333333",
@@ -1944,7 +2003,7 @@
             "id": "f859be32-8098-4af6-9abb-c3eb25efce48",
             "data": {
               "type": "tm.Actor",
-              "name": "E8: SCPC Website",
+              "name": "E7: SCPC Website",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -2076,6 +2135,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 8
+    "threatTop": 6
   }
 }
