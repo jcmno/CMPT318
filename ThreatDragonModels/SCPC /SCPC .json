@@ -30,7 +30,7 @@
             },
             "attrs": {
               "label": {
-                "text": "TB1"
+                "text": "TB2 Google Account Services"
               }
             },
             "visible": true,
@@ -39,7 +39,7 @@
             "id": "c89facdb-40d2-4d5c-a086-d9f1ae176d17",
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "TB1",
+              "name": "TB2 Google Account Services",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -49,128 +49,8 @@
           },
           {
             "position": {
-              "x": 778.75,
-              "y": -300
-            },
-            "size": {
-              "width": 210,
-              "height": 210
-            },
-            "attrs": {
-              "text": {
-                "text": "Google Account Access "
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "process",
-            "zIndex": 1,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "dad06070-24cd-48ea-ad15-677b12a7a7cd"
-                },
-                {
-                  "group": "right",
-                  "id": "699d5afd-f689-492f-bfb9-6c94af58b05b"
-                },
-                {
-                  "group": "bottom",
-                  "id": "653fdc2c-ef0d-409f-9568-444725f15d33"
-                },
-                {
-                  "group": "left",
-                  "id": "d8cbab23-92b1-49ab-8b48-26eb332072ba"
-                }
-              ]
-            },
-            "id": "d0ab9f4d-4407-4d3c-b846-7f2b9defb097",
-            "data": {
-              "type": "tm.Process",
-              "name": "Google Account Access ",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 180,
-              "y": 360.0000000000024
+              "x": 20,
+              "y": 150
             },
             "size": {
               "width": 112.5,
@@ -286,8 +166,8 @@
           },
           {
             "position": {
-              "x": 97.5,
-              "y": -225
+              "x": 40,
+              "y": -260
             },
             "size": {
               "width": 112.5,
@@ -403,16 +283,16 @@
           },
           {
             "position": {
-              "x": 758.75,
-              "y": 420
+              "x": 748.75,
+              "y": 224.9999999999999
             },
             "size": {
-              "width": 120,
+              "width": 200,
               "height": 60
             },
             "attrs": {
               "text": {
-                "text": "Google Drive "
+                "text": "D2 Google Drive File Storage"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -511,7 +391,7 @@
             "id": "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
             "data": {
               "type": "tm.Store",
-              "name": "Google Drive ",
+              "name": "D2 Google Drive File Storage",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -527,8 +407,8 @@
           },
           {
             "position": {
-              "x": 988.75,
-              "y": -418
+              "x": 688.75,
+              "y": -490
             },
             "size": {
               "width": 220,
@@ -918,105 +798,6 @@
             ]
           },
           {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "075df450-1b8d-4a00-98ee-70115407d300",
-            "source": {
-              "cell": "d0ab9f4d-4407-4d3c-b846-7f2b9defb097",
-              "port": "653fdc2c-ef0d-409f-9568-444725f15d33"
-            },
-            "target": {
-              "cell": "ab49480a-efaf-4588-bf6c-b657f9a4d90d",
-              "port": "64f736f2-dbad-406d-841a-dbaab65a8c7a"
-            },
-            "vertices": [
-              {
-                "x": 760,
-                "y": 5
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F3 Google Account created using external email",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F3 Google Account created using external email"
-            ],
-            "id": "dd6a42cf-d9ce-4742-aacf-ff4342b612f1",
-            "source": {
-              "cell": "8dae36ba-2183-4440-b4ab-27d5a99139b8",
-              "port": "e90da5d4-bbd5-4873-afc1-fc14bc083bdb"
-            },
-            "target": {
-              "cell": "d0ab9f4d-4407-4d3c-b846-7f2b9defb097",
-              "port": "dad06070-24cd-48ea-ad15-677b12a7a7cd"
-            },
-            "vertices": []
-          },
-          {
             "position": {
               "x": 380,
               "y": -490
@@ -1037,6 +818,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -1130,8 +912,7 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
-            },
-            "zIndex": 11
+            }
           },
           {
             "position": {
@@ -1154,6 +935,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -1237,7 +1019,6 @@
               ]
             },
             "id": "ab49480a-efaf-4588-bf6c-b657f9a4d90d",
-            "zIndex": 12,
             "data": {
               "type": "tm.Actor",
               "name": "E5 Email Client: Gmail",
@@ -1295,12 +1076,127 @@
               "cell": "8dae36ba-2183-4440-b4ab-27d5a99139b8",
               "port": "885e3c67-4166-4b34-a5f5-486b0b932ea7"
             },
-            "vertices": [
-              {
-                "x": 250,
-                "y": -330
+            "vertices": []
+          },
+          {
+            "position": {
+              "x": 728.75,
+              "y": -80
+            },
+            "size": {
+              "width": 240,
+              "height": 230
+            },
+            "attrs": {
+              "text": {
+                "text": "P1 Google Drive File Management"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
-            ]
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "b36ad130-a509-4eff-a096-11e6a7774d5c"
+                },
+                {
+                  "group": "right",
+                  "id": "000690d0-4c79-418b-bef7-6735d6965590"
+                },
+                {
+                  "group": "bottom",
+                  "id": "39cd7c78-7a60-4386-aba9-cc1ada8f78a0"
+                },
+                {
+                  "group": "left",
+                  "id": "72b5481d-fe65-4959-bb6a-a7af4985f6c4"
+                }
+              ]
+            },
+            "id": "e4bfd67b-8587-4fd8-9e95-d6b4a937332e",
+            "zIndex": 14,
+            "data": {
+              "type": "tm.Process",
+              "name": "P1 Google Drive File Management",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
           }
         ]
       }
