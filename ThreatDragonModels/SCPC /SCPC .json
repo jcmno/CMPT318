@@ -46,7 +46,8 @@
               "crossingFlows": [
                 "c1e2712f-143a-4bd7-b833-d647f4d715dc",
                 "131e43a9-8496-4d73-a57a-dab1bbff4832",
-                "ee178090-810a-441b-8584-cb88a84418af"
+                "ee178090-810a-441b-8584-cb88a84418af",
+                "a51b010a-bc51-4d64-ab98-89a5bd485046"
               ],
               "containedElements": [
                 "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
@@ -72,8 +73,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "1294661c-36ed-45e3-948c-ed222b97de2a",
             "zIndex": -1,
+            "id": "1294661c-36ed-45e3-948c-ed222b97de2a",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "TB1 Easy on Net Hosting Services",
@@ -1223,6 +1224,68 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F7 Download Files Directly (Assumed)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "c89facdb-40d2-4d5c-a086-d9f1ae176d17"
+              ]
+            },
+            "labels": [
+              "F7 Download Files Directly (Assumed)"
+            ],
+            "id": "a51b010a-bc51-4d64-ab98-89a5bd485046",
+            "source": {
+              "cell": "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
+              "port": "d10fce8f-93d1-40e5-a16a-e7a03065067c"
+            },
+            "target": {
+              "cell": "8337e1ab-3dca-4781-a6a7-68bef2647d19",
+              "port": "9ea24956-606a-4813-99d7-58c416fc07cf"
+            },
+            "vertices": [
+              {
+                "x": 850,
+                "y": 320
+              },
+              {
+                "x": 540,
+                "y": 320
+              },
+              {
+                "x": 190,
+                "y": 260
+              }
+            ]
+          },
+          {
             "position": {
               "x": 380,
               "y": -490
@@ -1531,6 +1594,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 14,
             "ports": {
               "groups": {
                 "top": {
@@ -1614,7 +1678,6 @@
               ]
             },
             "id": "e4bfd67b-8587-4fd8-9e95-d6b4a937332e",
-            "zIndex": 14,
             "data": {
               "type": "tm.Process",
               "name": "P1 Google Drive File Sharing System",
@@ -1651,6 +1714,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 15,
             "ports": {
               "groups": {
                 "top": {
@@ -1734,7 +1798,6 @@
               ]
             },
             "id": "c2bb3e8f-429b-4854-9997-19322220338e",
-            "zIndex": 15,
             "data": {
               "type": "tm.Actor",
               "name": "E6 Personal Gmail",
@@ -1768,6 +1831,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 16,
             "ports": {
               "groups": {
                 "top": {
@@ -1851,7 +1915,6 @@
               ]
             },
             "id": "f859be32-8098-4af6-9abb-c3eb25efce48",
-            "zIndex": 16,
             "data": {
               "type": "tm.Actor",
               "name": "E7: SCPC Website",
@@ -1885,6 +1948,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 17,
             "ports": {
               "groups": {
                 "top": {
@@ -1968,7 +2032,6 @@
               ]
             },
             "id": "17304ac5-00d7-40d1-aa03-aba1a2948ede",
-            "zIndex": 17,
             "data": {
               "type": "tm.Actor",
               "name": "E2 Staff",
