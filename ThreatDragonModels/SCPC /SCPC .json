@@ -106,7 +106,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E2 Volunteer"
+                "text": "E3 Volunteer"
               },
               "body": {
                 "stroke": "#333333",
@@ -202,7 +202,7 @@
             "id": "8337e1ab-3dca-4781-a6a7-68bef2647d19",
             "data": {
               "type": "tm.Actor",
-              "name": "E2 Volunteer",
+              "name": "E3 Volunteer",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -343,11 +343,13 @@
                 "text": "D2 Google Drive File Storage"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -444,13 +446,33 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "c1915f75-050d-45aa-a059-36005357df35",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "Volunteers are able to access Google Drive File Storage upon logging into their personal Gmail account. If their personal Gmail account becomes compromised, an attacker will have full access to SCPC's Google Drive File Storage. Since this requires their personal Gmail account login, there is no guarantee that they",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 3,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -464,7 +486,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E3 EasyOnNet Service Provider "
+                "text": "E7 EasyOnNet Service Provider "
               },
               "body": {
                 "stroke": "#333333",
@@ -560,7 +582,7 @@
             "id": "558d858c-17da-41bf-93b0-bef887962bfd",
             "data": {
               "type": "tm.Actor",
-              "name": "E3 EasyOnNet Service Provider ",
+              "name": "E7 EasyOnNet Service Provider ",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -927,7 +949,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F5 Login",
+              "name": "F7 Login",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -943,7 +965,7 @@
               ]
             },
             "labels": [
-              "F5 Login"
+              "F7 Login"
             ],
             "id": "ee178090-810a-441b-8584-cb88a84418af",
             "source": {
@@ -981,7 +1003,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F6 Review/Update",
+              "name": "F8 Review/Update",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -995,7 +1017,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F6 Review/Update"
+              "F8 Review/Update"
             ],
             "id": "a3d3c041-60c0-4aeb-a5b7-80cca16f71e0",
             "source": {
@@ -1033,7 +1055,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F3 Login/Review/Update/Assign",
+              "name": "F5 Login/Review/Update/Assign",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1047,7 +1069,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F3 Login/Review/Update/Assign"
+              "F5 Login/Review/Update/Assign"
             ],
             "id": "bcb836be-4611-48d8-83e3-05a64227d8dd",
             "source": {
@@ -1080,7 +1102,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F4 Access permission is given for Volunteer Personal Emails",
+              "name": "F6 Access permission is given for Volunteer Personal Emails",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1094,7 +1116,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F4 Access permission is given for Volunteer Personal Emails"
+              "F6 Access permission is given for Volunteer Personal Emails"
             ],
             "id": "1f2a33ef-0c01-4490-9af8-8f76ba97b2e0",
             "source": {
@@ -1175,7 +1197,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F3 Access through shared account",
+              "name": "F4 Access through shared account",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1210,7 +1232,7 @@
               }
             },
             "labels": [
-              "F3 Access through shared account"
+              "F4 Access through shared account"
             ],
             "id": "cf77dfab-3f01-404d-a7f3-e534d2b615f8",
             "source": {
@@ -1227,8 +1249,7 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
                 "targetMarker": {
                   "name": "block"
                 },
@@ -1244,42 +1265,28 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F7 Download Files Directly (Assumed)",
+              "name": "F9 Download Files Directly (Assumed)",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [
-                {
-                  "id": "dd504545-a2f1-4d28-bb08-b048a748651d",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Information disclosure",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": false,
-                  "number": 7,
-                  "score": ""
-                }
-              ],
+              "threats": [],
               "trustBoundaryIds": [
                 "c89facdb-40d2-4d5c-a086-d9f1ae176d17"
               ],
               "threatFrequency": {
                 "tampering": 0,
-                "informationDisclosure": 1,
+                "informationDisclosure": 0,
                 "denialOfService": 0
               }
             },
             "labels": [
-              "F7 Download Files Directly (Assumed)"
+              "F9 Download Files Directly (Assumed)"
             ],
             "id": "a51b010a-bc51-4d64-ab98-89a5bd485046",
             "source": {
@@ -1296,7 +1303,7 @@
                 "y": 320
               },
               {
-                "x": 540,
+                "x": 490,
                 "y": 320
               },
               {
@@ -1841,7 +1848,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E7: SCPC Website"
+                "text": "E8: SCPC Website"
               },
               "body": {
                 "stroke": "#333333",
@@ -1937,7 +1944,7 @@
             "id": "f859be32-8098-4af6-9abb-c3eb25efce48",
             "data": {
               "type": "tm.Actor",
-              "name": "E7: SCPC Website",
+              "name": "E8: SCPC Website",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -2069,6 +2076,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 7
+    "threatTop": 8
   }
 }
