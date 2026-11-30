@@ -54,19 +54,48 @@
                 "e4bfd67b-8587-4fd8-9e95-d6b4a937332e",
                 "c2bb3e8f-429b-4854-9997-19322220338e"
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
             "position": {
-              "x": 20,
-              "y": 150
+              "x": 339.9999999999984,
+              "y": -569.9999999999975
+            },
+            "size": {
+              "width": 600,
+              "height": 360
+            },
+            "attrs": {
+              "label": {
+                "text": "TB1 Easy on Net Hosting Services"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "1294661c-36ed-45e3-948c-ed222b97de2a",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "TB1 Easy on Net Hosting Services",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "c1e2712f-143a-4bd7-b833-d647f4d715dc",
+                "131e43a9-8496-4d73-a57a-dab1bbff4832",
+                "ffda993f-b97c-44b3-8bef-f12717c06164"
+              ],
+              "containedElements": [
+                "558d858c-17da-41bf-93b0-bef887962bfd",
+                "8dae36ba-2183-4440-b4ab-27d5a99139b8",
+                "50602527-1ce3-4f09-9e14-febc66728096"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 40,
+              "y": 154.9999999999999
             },
             "size": {
               "width": 112.5,
@@ -741,7 +770,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "c89facdb-40d2-4d5c-a086-d9f1ae176d17"
+                "c89facdb-40d2-4d5c-a086-d9f1ae176d17",
+                "1294661c-36ed-45e3-948c-ed222b97de2a"
               ]
             },
             "labels": [
@@ -795,7 +825,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "c89facdb-40d2-4d5c-a086-d9f1ae176d17"
+                "c89facdb-40d2-4d5c-a086-d9f1ae176d17",
+                "1294661c-36ed-45e3-948c-ed222b97de2a"
               ]
             },
             "labels": [
@@ -837,7 +868,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "F5 Login",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -853,7 +884,7 @@
               ]
             },
             "labels": [
-              "Data Flow"
+              "F5 Login"
             ],
             "id": "ee178090-810a-441b-8584-cb88a84418af",
             "source": {
@@ -864,7 +895,12 @@
               "cell": "c2bb3e8f-429b-4854-9997-19322220338e",
               "port": "be3367d7-baf9-4a03-bf68-784c30fcded3"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 300,
+                "y": 185
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -886,7 +922,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "F6 Review/Update",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -900,7 +936,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "F6 Review/Update"
             ],
             "id": "a3d3c041-60c0-4aeb-a5b7-80cca16f71e0",
             "source": {
@@ -911,7 +947,12 @@
               "cell": "4c83bba0-aeea-4c82-903f-e6a743eebbfd",
               "port": "77bc627a-5760-4605-91a6-6cae7efe3809"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 720,
+                "y": 210
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -980,7 +1021,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "F4 Access permission is given for Volunteer Personal Emails",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -994,7 +1035,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "F4 Access permission is given for Volunteer Personal Emails"
             ],
             "id": "1f2a33ef-0c01-4490-9af8-8f76ba97b2e0",
             "source": {
@@ -1272,7 +1313,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "1294661c-36ed-45e3-948c-ed222b97de2a"
+              ]
             },
             "labels": [
               "F3 Staff has a company Email Inbox"
@@ -1299,7 +1342,7 @@
             },
             "attrs": {
               "text": {
-                "text": "P1 Google Drive File Management"
+                "text": "P1 Google Drive File Sharing System"
               },
               "body": {
                 "stroke": "#333333",
@@ -1395,7 +1438,7 @@
             "zIndex": 14,
             "data": {
               "type": "tm.Process",
-              "name": "P1 Google Drive File Management",
+              "name": "P1 Google Drive File Sharing System",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1419,7 +1462,7 @@
             },
             "attrs": {
               "text": {
-                "text": "E6 Personal Email"
+                "text": "E6 Personal Gmail"
               },
               "body": {
                 "stroke": "#333333",
@@ -1515,7 +1558,7 @@
             "zIndex": 15,
             "data": {
               "type": "tm.Actor",
-              "name": "E6 Personal Email",
+              "name": "E6 Personal Gmail",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
