@@ -49,12 +49,12 @@
           },
           {
             "position": {
-              "x": 390,
-              "y": -155
+              "x": 778.75,
+              "y": -300
             },
             "size": {
-              "width": 230,
-              "height": 160
+              "width": 210,
+              "height": 210
             },
             "attrs": {
               "text": {
@@ -286,8 +286,8 @@
           },
           {
             "position": {
-              "x": 190,
-              "y": -260
+              "x": 97.5,
+              "y": -225
             },
             "size": {
               "width": 112.5,
@@ -403,8 +403,8 @@
           },
           {
             "position": {
-              "x": 920,
-              "y": -20
+              "x": 758.75,
+              "y": 420
             },
             "size": {
               "width": 120,
@@ -527,7 +527,7 @@
           },
           {
             "position": {
-              "x": 378.75,
+              "x": 988.75,
               "y": -418
             },
             "size": {
@@ -644,8 +644,8 @@
           },
           {
             "position": {
-              "x": 750,
-              "y": -300
+              "x": 430,
+              "y": -360
             },
             "size": {
               "width": 120,
@@ -860,7 +860,7 @@
             },
             "vertices": [
               {
-                "x": 680,
+                "x": 400,
                 "y": -180
               }
             ]
@@ -912,7 +912,7 @@
             },
             "vertices": [
               {
-                "x": 950,
+                "x": 600,
                 "y": -190
               }
             ]
@@ -937,7 +937,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F3 Staff has a company Email Inbox",
+              "name": "Data Flow",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -951,32 +951,75 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F3 Staff has a company Email Inbox"
+              "Data Flow"
             ],
-            "id": "ffda993f-b97c-44b3-8bef-f12717c06164",
+            "id": "075df450-1b8d-4a00-98ee-70115407d300",
             "source": {
-              "cell": "b771fc51-f48c-4cf1-b298-5cdba711e686",
-              "port": "46bc152b-4db1-431a-9b66-b68f94668126"
+              "cell": "d0ab9f4d-4407-4d3c-b846-7f2b9defb097",
+              "port": "653fdc2c-ef0d-409f-9568-444725f15d33"
             },
             "target": {
-              "cell": "50602527-1ce3-4f09-9e14-febc66728096",
-              "port": "bb13d251-cf12-46fd-be83-f476372fd08a"
+              "cell": "ab49480a-efaf-4588-bf6c-b657f9a4d90d",
+              "port": "64f736f2-dbad-406d-841a-dbaab65a8c7a"
             },
             "vertices": [
               {
-                "x": 380,
-                "y": -480
-              },
-              {
-                "x": 710,
-                "y": -500
+                "x": 760,
+                "y": 5
               }
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F3 Google Account created using external email",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F3 Google Account created using external email"
+            ],
+            "id": "dd6a42cf-d9ce-4742-aacf-ff4342b612f1",
+            "source": {
+              "cell": "8dae36ba-2183-4440-b4ab-27d5a99139b8",
+              "port": "e90da5d4-bbd5-4873-afc1-fc14bc083bdb"
+            },
+            "target": {
+              "cell": "d0ab9f4d-4407-4d3c-b846-7f2b9defb097",
+              "port": "dad06070-24cd-48ea-ad15-677b12a7a7cd"
+            },
+            "vertices": []
+          },
+          {
             "position": {
-              "x": 700,
-              "y": -418
+              "x": 380,
+              "y": -490
             },
             "size": {
               "width": 220,
@@ -1092,8 +1135,8 @@
           },
           {
             "position": {
-              "x": 740,
-              "y": -110
+              "x": 410,
+              "y": -30
             },
             "size": {
               "width": 160,
@@ -1206,6 +1249,58 @@
               "providesAuthentication": false,
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 13,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F3 Staff has a company Email Inbox",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F3 Staff has a company Email Inbox"
+            ],
+            "id": "ffda993f-b97c-44b3-8bef-f12717c06164",
+            "source": {
+              "cell": "b771fc51-f48c-4cf1-b298-5cdba711e686",
+              "port": "417fef69-561c-4c5f-b632-0bbf5acd6da6"
+            },
+            "target": {
+              "cell": "8dae36ba-2183-4440-b4ab-27d5a99139b8",
+              "port": "885e3c67-4166-4b34-a5f5-486b0b932ea7"
+            },
+            "vertices": [
+              {
+                "x": 250,
+                "y": -330
+              }
+            ]
           }
         ]
       }
